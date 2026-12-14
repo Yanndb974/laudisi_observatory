@@ -10,14 +10,15 @@ authors:
   - family-names: de Boisvilliers
     given-names: Yann
     email: yann.deboisvilliers@psl.eu
-    affiliation: Université Paris-Dauphine–PSL / EHESS
     # orcid: 'https://orcid.org/0000-0000-0000-0000'
 abstract: >-
   Observatoire Laudisi is a research instrument that has
   captured, transcribed and analysed French rolling-news
   television continuously since March 2026: four national
-  channels (BFMTV, CNews, franceinfo, LCI) and seventeen
-  regional ones (10 BFM local stations, 7 France 3 stations).
+  channels (BFMTV, CNews, franceinfo, LCI), seventeen
+  regional ones (10 BFM local stations, 7 France 3 stations)
+  and four comparison channels (France 2, France 24,
+  BFM Business, LCP – Public Sénat).
   Audio and keyframes are recorded 24/7 and aligned on a
   single timeline — spoken word, speaker identity and
   on-screen banners — supporting the study of agenda
